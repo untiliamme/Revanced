@@ -7,14 +7,16 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
+Patches: crimera/piko/patches-3.13.0.mpp  
+[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0)
 
-Patches: SysAdminDoc/HushFacebook/patches-0.28.0.apk  
-[Changelog](https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.28.0)
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
+
+Patches: SysAdminDoc/HushFacebook/patches-0.29.0.apk  
+[Changelog](https://github.com/SysAdminDoc/HushFacebook/releases/tag/v0.29.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
 
 Skipped:  
-Patches: crimera/piko/patches-3.12.0.mpp    
-Patches: crimera/piko-newx/patches-3.75.0.mpp    
+Patches: crimera/piko-newx/patches-3.75.0.mpp      
